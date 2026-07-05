@@ -40,38 +40,38 @@ function ProductCard({ item, i }: { item: (typeof items)[number]; i: number }) {
     >
       <motion.div
         style={{ rotateX: rx, rotateY: ry }}
-        className="relative overflow-hidden rounded-[28px] border border-border/60 bg-white p-3 shadow-[0_10px_40px_-20px_rgba(30,144,255,0.35)] transition-shadow duration-500 hover:shadow-[0_30px_80px_-30px_rgba(30,144,255,0.55)]"
+        className="relative overflow-hidden rounded-2xl border border-border/60 bg-white p-2 shadow-[0_10px_40px_-20px_rgba(30,144,255,0.35)] transition-shadow duration-500 sm:rounded-[28px] sm:p-3 hover:shadow-[0_30px_80px_-30px_rgba(30,144,255,0.55)]"
       >
-        <div className="relative aspect-[4/5] overflow-hidden rounded-[20px] bg-brand-mist">
+        <div className="relative aspect-[4/5] overflow-hidden rounded-xl bg-brand-mist sm:rounded-[20px]">
           <img
             src={item.img}
             alt={item.name}
             loading="lazy"
             className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.06]"
           />
-          <span className="absolute left-3 top-3 rounded-full bg-white/90 px-3 py-1 text-[10px] font-bold uppercase tracking-wider text-brand-deep">
+          <span className="absolute left-2 top-2 rounded-full bg-white/90 px-2 py-0.5 text-[9px] font-bold uppercase tracking-wider text-brand-deep sm:left-3 sm:top-3 sm:px-3 sm:py-1 sm:text-[10px]">
             {item.badge}
           </span>
           <button
             aria-label="Favorite"
-            className="absolute right-3 top-3 grid h-9 w-9 place-items-center rounded-full glass text-brand-deep transition hover:scale-110"
+            className="absolute right-2 top-2 grid h-7 w-7 place-items-center rounded-full glass text-brand-deep transition hover:scale-110 sm:right-3 sm:top-3 sm:h-9 sm:w-9"
           >
-            <Heart className="h-4 w-4" />
+            <Heart className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
           </button>
         </div>
-        <div className="flex items-end justify-between gap-4 px-2 pt-4 pb-2">
-          <div>
-            <div className="text-[11px] font-semibold uppercase tracking-widest text-brand">{item.cat}</div>
-            <h3 className="mt-1 font-display text-lg font-bold text-ink">{item.name}</h3>
-            <p className="mt-1 text-sm text-ink-soft">{item.note}</p>
+        <div className="flex items-end justify-between gap-2 px-1.5 pt-3 pb-1.5 sm:gap-4 sm:px-2 sm:pt-4 sm:pb-2">
+          <div className="min-w-0">
+            <div className="text-[9px] font-semibold uppercase tracking-widest text-brand sm:text-[11px]">{item.cat}</div>
+            <h3 className="mt-0.5 font-display text-sm font-bold text-ink sm:mt-1 sm:text-lg">{item.name}</h3>
+            <p className="mt-0.5 hidden text-sm text-ink-soft sm:mt-1 sm:block">{item.note}</p>
           </div>
-          <div className="flex flex-col items-end gap-2">
-            <span className="font-display text-base font-extrabold text-ink">{item.price}</span>
+          <div className="flex shrink-0 flex-col items-end gap-1.5 sm:gap-2">
+            <span className="font-display text-sm font-extrabold text-ink sm:text-base">{item.price}</span>
             <button
               aria-label="Quick order"
-              className="grid h-9 w-9 place-items-center rounded-full bg-gradient-to-br from-brand-deep to-brand text-white shadow-lg shadow-brand/30 transition hover:scale-110"
+              className="grid h-7 w-7 place-items-center rounded-full bg-gradient-to-br from-brand-deep to-brand text-white shadow-lg shadow-brand/30 transition hover:scale-110 sm:h-9 sm:w-9"
             >
-              <Plus className="h-4 w-4" />
+              <Plus className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
             </button>
           </div>
         </div>
