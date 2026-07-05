@@ -20,7 +20,7 @@ export function Hero() {
         mx.set(((e.clientX - r.left) / r.width) * 2 - 1);
         my.set(((e.clientY - r.top) / r.height) * 2 - 1);
       }}
-      className="relative isolate overflow-hidden pt-32 pb-20 md:pt-40 md:pb-28"
+      className="relative isolate overflow-x-clip pt-28 pb-16 md:pt-40 md:pb-28"
     >
       {/* Ambient blobs */}
       <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
@@ -30,7 +30,7 @@ export function Hero() {
         <div className="absolute inset-0 opacity-[0.35] [background-image:radial-gradient(circle_at_1px_1px,theme(colors.slate.300)_1px,transparent_0)] [background-size:22px_22px] [mask-image:radial-gradient(ellipse_at_center,black,transparent_70%)]" />
       </div>
 
-      <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 px-4 md:grid-cols-2 md:gap-8">
+      <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 md:grid-cols-2 md:gap-8">
         {/* Left */}
         <div className="relative z-10">
           <motion.div
@@ -50,7 +50,7 @@ export function Hero() {
               hidden: {},
               show: { transition: { staggerChildren: 0.08 } },
             }}
-            className="mt-6 font-display text-5xl font-extrabold leading-[1.02] tracking-tight text-ink md:text-7xl"
+            className="mt-6 font-display text-4xl font-extrabold leading-[1.05] tracking-tight text-ink sm:text-5xl md:text-7xl"
           >
             {["Happiness", "in every", "scoop."].map((word, i) => (
               <motion.span
@@ -71,7 +71,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.5, duration: 0.6 }}
-            className="mt-6 max-w-lg text-lg leading-relaxed text-ink-soft"
+            className="mt-5 max-w-lg text-base leading-relaxed text-ink-soft md:text-lg"
           >
             Premium ice cream, hot waffles, silky falooda, thick milkshakes and
             signature sundaes — handcrafted daily for the moments that matter.
@@ -98,22 +98,22 @@ export function Hero() {
             </a>
           </motion.div>
 
-          <div className="mt-10 grid max-w-md grid-cols-3 gap-4">
+          <div className="mt-8 grid max-w-md grid-cols-3 gap-3 md:mt-10 md:gap-4">
             {[
               { k: "4.5", l: "Google rating" },
               { k: "142+", l: "Happy reviews" },
               { k: "20+", l: "Signature flavors" },
             ].map((s) => (
-              <div key={s.l} className="rounded-2xl glass px-4 py-3">
-                <div className="font-display text-2xl font-extrabold text-ink">{s.k}</div>
-                <div className="text-[11px] font-medium uppercase tracking-wider text-ink-soft">{s.l}</div>
+              <div key={s.l} className="rounded-2xl glass px-3 py-2.5 md:px-4 md:py-3">
+                <div className="font-display text-xl font-extrabold text-ink md:text-2xl">{s.k}</div>
+                <div className="text-[10px] font-medium uppercase tracking-wider text-ink-soft md:text-[11px]">{s.l}</div>
               </div>
             ))}
           </div>
         </div>
 
         {/* Right visual */}
-        <div className="relative mx-auto w-full max-w-lg md:max-w-none" style={{ perspective: 1200 }}>
+        <div className="relative mx-auto w-full max-w-xs px-2 sm:max-w-sm md:max-w-none md:px-0" style={{ perspective: 1200 }}>
           <motion.div
             style={{ rotateX: rotX, rotateY: rotY }}
             className="relative aspect-square"
