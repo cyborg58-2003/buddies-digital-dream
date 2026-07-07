@@ -78,10 +78,18 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "Buddies Ice Cream — Happiness in Every Scoop | Wah Cantt" },
-      { name: "description", content: "Premium ice cream, hot waffles, falooda, milkshakes and signature sundaes crafted daily in Wah Cantt. Fresh, family-friendly, unforgettable." },
+      {
+        name: "description",
+        content:
+          "Premium ice cream, hot waffles, falooda, milkshakes and signature sundaes crafted daily in Wah Cantt. Fresh, family-friendly, unforgettable.",
+      },
       { name: "author", content: "Buddies Ice Cream" },
       { property: "og:title", content: "Buddies Ice Cream — Happiness in Every Scoop" },
-      { property: "og:description", content: "A modern dessert destination in Wah Cantt. Ice cream, waffles, falooda, milkshakes." },
+      {
+        property: "og:description",
+        content:
+          "A modern dessert destination in Wah Cantt. Ice cream, waffles, falooda, milkshakes.",
+      },
       { property: "og:type", content: "website" },
       { property: "og:site_name", content: "Buddies Ice Cream" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -91,10 +99,13 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         rel: "stylesheet",
         href: appCss,
       },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
-      { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" },
+      {
+        rel: "stylesheet",
+        href: "https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap",
+      },
     ],
   }),
   shellComponent: RootShell,
